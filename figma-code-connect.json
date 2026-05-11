@@ -1,0 +1,25 @@
+{
+  "_설명": "Figma Code Connect 매핑. Claude Code에서 get_code_connect_suggestions 실행 후 자동 생성됨.",
+  "mappings": {
+    "35:13955": {
+      "component": "Navbar",
+      "path": "src/components/ui/Navbar"
+    },
+    "31:26337": {
+      "component": "Gnbmenu",
+      "path": "src/components/ui/Gnbmenu"
+    },
+    "2128:778": {
+      "component": "DisplayKeyword",
+      "path": "src/components/ui/DisplayKeyword"
+    },
+    "31:38488": {
+      "component": "Logo",
+      "path": "src/components/ui/Logo"
+    },
+    "2119:10611": {
+      "component": "Button",
+      "path": "src/components/ui/Button"
+    }
+  }
+}

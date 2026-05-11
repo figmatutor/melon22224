@@ -1,0 +1,173 @@
+:root {
+  /* ============================================================
+   * Primitive Colors
+   * Figma 의 원시(primitive) 색상값. 직접 사용하지 말고
+   * 가능한 한 Semantic 토큰(아래 --color-*, --surface-*, --text-* 등)을 사용하세요.
+   * ============================================================ */
+
+  /* Primary (Melon Green) */
+  --primitive-primary-50: #e5fdf2;
+  --primitive-primary-100: #ccfae5;
+  --primitive-primary-200: #99f2ba;
+  --primitive-primary-300: #66e690;
+  --primitive-primary-400: #33d966;
+  --primitive-primary-500: #00cd3c;
+  --primitive-primary-600: #009930;
+  --primitive-primary-700: #007a26;
+  --primitive-primary-800: #005c1c;
+  --primitive-primary-900: #003d12;
+
+  /* Grey */
+  --primitive-grey-50: #f9f9f9;
+  --primitive-grey-100: #f2f2f2;
+  --primitive-grey-200: #dddddd;
+  --primitive-grey-300: #bbbbbb;
+  --primitive-grey-400: #999999;
+  --primitive-grey-500: #888888;
+  --primitive-grey-600: #666666;
+  --primitive-grey-700: #505050;
+  --primitive-grey-800: #333333;
+  --primitive-grey-900: #1a1a1a;
+
+  /* Red */
+  --primitive-red-50: #fff5f5;
+  --primitive-red-100: #ffeaeb;
+  --primitive-red-200: #ffd5d6;
+  --primitive-red-300: #ffbfc1;
+  --primitive-red-400: #ffa8ab;
+  --primitive-red-500: #ff9295;
+  --primitive-red-600: #d94c5e;
+  --primitive-red-700: #aa2535;
+  --primitive-red-800: #801020;
+  --primitive-red-900: #4d0008;
+
+  /* Green */
+  --primitive-green-50: #f3f9e9;
+  --primitive-green-100: #e2efc7;
+  --primitive-green-200: #c4e090;
+  --primitive-green-300: #add464;
+  --primitive-green-400: #9cca42;
+  --primitive-green-500: #8ac121;
+  --primitive-green-600: #6e9a1a;
+  --primitive-green-700: #537414;
+  --primitive-green-800: #374d0d;
+  --primitive-green-900: #1c2707;
+
+  /* Blue */
+  --primitive-blue-50: #e6f7ff;
+  --primitive-blue-100: #ccf0ff;
+  --primitive-blue-200: #99e6f2;
+  --primitive-blue-300: #66c9e8;
+  --primitive-blue-400: #33b5e5;
+  --primitive-blue-500: #00a1f1;
+  --primitive-blue-600: #0078d7;
+  --primitive-blue-700: #0058b3;
+  --primitive-blue-800: #003a6b;
+  --primitive-blue-900: #001a33;
+
+  /* Yellow */
+  --primitive-yellow-50: #fff7d6;
+  --primitive-yellow-100: #ffe7b8;
+  --primitive-yellow-200: #fde9a8;
+  --primitive-yellow-300: #fbe88b;
+  --primitive-yellow-400: #f7d96b;
+  --primitive-yellow-500: #f2c94c;
+  --primitive-yellow-600: #d97700;
+  --primitive-yellow-700: #a65a00;
+  --primitive-yellow-800: #6b4a00;
+  --primitive-yellow-900: #3a2a00;
+
+  /* General (Black-ish base) */
+  --primitive-general-900: #131927;
+
+  /* White (alpha scale) */
+  --primitive-white-100: #ffffff;
+  --primitive-white-90: #ffffffe5;
+  --primitive-white-80: #ffffffcc;
+  --primitive-white-70: #ffffffb2;
+  --primitive-white-60: #ffffff99;
+  --primitive-white-50: #ffffff80;
+  --primitive-white-40: #ffffff66;
+  --primitive-white-30: #ffffff4d;
+  --primitive-white-20: #ffffff33;
+  --primitive-white-10: #ffffff1a;
+
+  /* Black (alpha scale) */
+  --primitive-black-100: #000000;
+  --primitive-black-90: #000000e5;
+  --primitive-black-80: #000000cc;
+  --primitive-black-70: #000000b2;
+  --primitive-black-60: #00000099;
+  --primitive-black-50: #00000080;
+  --primitive-black-40: #00000066;
+  --primitive-black-30: #0000004d;
+  --primitive-black-20: #00000033;
+  --primitive-black-10: #0000001a;
+
+  /* ============================================================
+   * Semantic Colors
+   * 컴포넌트/UI 에서 실제로 사용해야 하는 토큰들.
+   * 가능한 한 Primitive 를 var() 로 참조합니다.
+   * ============================================================ */
+
+  /* Surface (배경 / 면) */
+  --surface-white: var(--primitive-white-100);
+  --surface-black: var(--primitive-black-100);
+  --surface-grey: var(--primitive-grey-100);
+  --surface-light-grey: var(--primitive-grey-50);
+  --surface-accent: var(--primitive-primary-500);
+  --surface-active: var(--primitive-primary-600);
+  --surface-pressed: var(--primitive-primary-700);
+  --surface-secondary: var(--primitive-green-500);
+
+  /* Text */
+  --text-primary-black: var(--primitive-general-900);
+  --text-primary-white: var(--primitive-white-100);
+  --text-secondary-white: var(--primitive-white-20);
+  --text-secondary-dark-grey: var(--primitive-grey-700);
+  --text-grey: var(--primitive-grey-600);
+  --text-light-grey: var(--primitive-grey-300);
+  --text-disabled: var(--primitive-grey-400);
+  --text-accent: var(--primitive-primary-500);
+  --text-secondary: var(--primitive-green-500);
+  --text-info: var(--primitive-blue-600);
+  --text-success: var(--primitive-primary-500);
+  --text-warning: var(--primitive-yellow-500);
+  --text-error: var(--primitive-red-500);
+  --text-info-bright: var(--primitive-blue-500);
+
+  /* Icon */
+  --icon-white: var(--primitive-white-100);
+  --icon-black: var(--primitive-black-100);
+  --icon-grey: var(--primitive-grey-600);
+  --icon-light-grey: var(--primitive-grey-300);
+  --icon-disabled: var(--primitive-grey-400);
+  --icon-accent: var(--primitive-primary-500);
+  --icon-secondary: var(--primitive-green-500);
+  --icon-success: var(--primitive-primary-500);
+  --icon-info: var(--primitive-blue-500);
+  --icon-warning: var(--primitive-yellow-500);
+  --icon-error: var(--primitive-red-500);
+
+  /* Border */
+  --border-default: var(--primitive-grey-200);
+  --border-divider: var(--primitive-grey-100);
+  --border-grey: var(--primitive-grey-600);
+  --border-disabled: var(--primitive-grey-400);
+  --border-accent: var(--primitive-primary-500);
+  --border-focused: var(--primitive-primary-800);
+  --border-secondary: var(--primitive-green-500);
+
+  /* ============================================================
+   * Legacy / Compatibility aliases
+   * 기존 컴포넌트가 참조하던 --color-* 네이밍 유지
+   * ============================================================ */
+  --color-bg-primary: var(--surface-white);
+  --color-bg-secondary: var(--surface-light-grey);
+  --color-text-primary: var(--text-primary-black);
+  --color-text-secondary: var(--text-grey);
+  --color-border-default: var(--border-default);
+  --color-brand-primary: var(--surface-accent);
+  --color-status-success: var(--text-success);
+  --color-status-error: var(--text-error);
+}

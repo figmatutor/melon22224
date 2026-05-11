@@ -1,0 +1,124 @@
+:root {
+  /* ============================================================
+   * Spacing
+   * Figma: Spacing/spacing-* (단위: px)
+   * ============================================================ */
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 20px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 40px;
+
+  /* ============================================================
+   * Radius
+   * Figma: Radius/radius-* + Spacing System/radius-xl
+   * ============================================================ */
+  --radius-none: 0px;
+  --radius-xxs: 2px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ============================================================
+   * Typography — Font Family
+   * Figma: font family/Font 1
+   * ============================================================ */
+  --font-family-sans: "Pretendard", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+  --font-family-inter: "Inter", sans-serif;
+
+  /* ============================================================
+   * Typography — Font Size
+   * Figma: font size/* (px)
+   * ============================================================ */
+  --font-size-10: 10px;
+  --font-size-12: 12px;
+  --font-size-13: 13px;
+  --font-size-15: 15px;
+  --font-size-16: 16px;
+  --font-size-17: 17px;
+
+  /* Legacy text-size aliases (rem) */
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+
+  /* ============================================================
+   * Typography — Line Height
+   * Figma: line height/* (px)
+   * ============================================================ */
+  --line-height-13: 13px;
+  --line-height-14: 14px;
+  --line-height-16: 16px;
+  --line-height-18: 18px;
+  --line-height-28: 28px;
+  --line-height-58: 58px;
+
+  /* ============================================================
+   * Typography — Font Weight
+   * Figma: font weight/*
+   * ============================================================ */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ============================================================
+   * Typography — Text Styles (composite tokens)
+   * Figma: Text Font/* and www.melon.com/Pretendard/*
+   * 각 텍스트 스타일을 컴포지트 변수로 제공.
+   * ============================================================ */
+
+  /* Inter 기반 (디자인 헤더용) */
+  --text-h1-font-family: var(--font-family-inter);
+  --text-h1-font-size: 48px;
+  --text-h1-line-height: 58px;
+  --text-h1-font-weight: var(--font-weight-semibold);
+  --text-h1-letter-spacing: 0;
+
+  --text-h5-font-family: var(--font-family-inter);
+  --text-h5-font-size: 24px;
+  --text-h5-line-height: 28px;
+  --text-h5-font-weight: var(--font-weight-semibold);
+  --text-h5-letter-spacing: 0;
+
+  --text-body-font-family: var(--font-family-inter);
+  --text-body-font-size: 16px;
+  --text-body-line-height: 24px;
+  --text-body-font-weight: var(--font-weight-regular);
+  --text-body-letter-spacing: 0;
+
+  /* Pretendard 기반 (Melon 본문용) */
+  --text-pretendard-semibold-font-family: var(--font-family-sans);
+  --text-pretendard-semibold-font-size: var(--font-size-13);
+  --text-pretendard-semibold-line-height: var(--line-height-16);
+  --text-pretendard-semibold-font-weight: var(--font-weight-semibold);
+
+  --text-pretendard-bold-font-family: var(--font-family-sans);
+  --text-pretendard-bold-font-size: var(--font-size-12);
+  --text-pretendard-bold-line-height: var(--line-height-14);
+  --text-pretendard-bold-font-weight: var(--font-weight-bold);
+
+  --text-pretendard-regular-font-family: var(--font-family-sans);
+  --text-pretendard-regular-font-size: var(--font-size-12);
+  --text-pretendard-regular-line-height: var(--line-height-14);
+  --text-pretendard-regular-font-weight: var(--font-weight-regular);
+
+  /* ============================================================
+   * Shadow
+   * Figma: Shadow/shadow-* (DROP_SHADOW effect)
+   * ============================================================ */
+  --shadow-small: 0 2px 4px 0 rgb(0 0 0 / 0.05);
+  --shadow-medium: 0 4px 12px 0 rgb(0 0 0 / 0.08);
+  --shadow-large: 0 8px 24px 0 rgb(0 0 0 / 0.12);
+
+  /* Legacy aliases */
+  --shadow-sm: var(--shadow-small);
+  --shadow-md: var(--shadow-medium);
+  --shadow-lg: var(--shadow-large);
+}
