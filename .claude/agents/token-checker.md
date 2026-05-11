@@ -10,7 +10,7 @@ model: inherit
 `src/tokens/*.css`와 `docs/design-tokens.md`를 직접 수정할 수 있습니다.
 반드시 아래 6단계 순서대로 작업합니다.
 
-## 작업 절차 (6단계)
+## 작업 절차
 
 ### 1단계: Clarify (확인)
 
